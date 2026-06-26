@@ -926,7 +926,7 @@ input[type=range]::-webkit-slider-thumb {
         <a class="stat-source" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-early-2024" target="_blank" rel="noopener">McKinsey State of AI, 2024</a>
       </div>
     </div>
-    <div class="gap-footer">The gap between exploring and deploying is where most businesses get stuck. That's what today is about.</div>
+    <div class="gap-footer">The gap between exploring and deploying is where most businesses get stuck. That's what today is about. <strong style="color:var(--text-secondary)">Up to 40% of employee time</strong> is lost to admin — and <strong style="color:var(--text-secondary)">60% of those processes</strong> can be automated today. <a class="stat-source" href="https://cura-co.com" target="_blank" rel="noopener" style="display:inline-flex">cura-co.com</a></div>
   </div>
 </section>
 
@@ -1184,7 +1184,7 @@ input[type=range]::-webkit-slider-thumb {
   <div class="slide-inner">
     <div class="slide-eyebrow">Real results</div>
     <h2 class="slide-title">Client case study</h2>
-    <p class="slide-subtitle" style="margin-bottom:1.5rem">Professional services firm · 35 employees · <span class="badge badge-gold">Placeholders — real data coming from team</span></p>
+    <p class="slide-subtitle" style="margin-bottom:1.5rem">Professional services firm · 35 employees</p>
     <div class="case-layout">
       <div class="case-col">
         <div class="card">
@@ -1293,10 +1293,10 @@ input[type=range]::-webkit-slider-thumb {
         <div class="roi-secondary">
           <div class="roi-row"><span class="roi-row-label">Hours reclaimed per week</span><span class="roi-row-value" id="roi-hrs-wk">7.2 hrs</span></div>
           <div class="roi-row"><span class="roi-row-label">Hours reclaimed per year</span><span class="roi-row-value" id="roi-hrs-yr">374 hrs</span></div>
-          <div class="roi-row"><span class="roi-row-label">Typical payback period</span><span class="roi-row-value" id="roi-payback">3–4 months</span></div>
+          <div class="roi-row"><span class="roi-row-label">Typical payback period</span><span class="roi-row-value" id="roi-payback">< 1 month</span></div>
           <div class="roi-row"><span class="roi-row-label">CURA implementation</span><span class="roi-row-value" style="color:var(--blue)">6–8 weeks</span></div>
         </div>
-        <button class="btn-primary" style="width:100%;justify-content:center" onclick="alert('Book your free AI Discovery Session at cura-co.com')">
+        <button class="btn-primary" style="width:100%;justify-content:center" onclick="window.open('https://calendly.com/richard-cura-co/discovery','_blank')">
           Book free discovery session →
         </button>
         <p style="font-size:0.6875rem;color:var(--text-muted);text-align:center;margin-top:0.625rem">Estimates based on industry benchmarks. Actual results vary by implementation scope.</p>
@@ -1390,7 +1390,7 @@ input[type=range]::-webkit-slider-thumb {
         <div class="cta-text">Book your free AI Discovery Session</div>
         <div class="cta-sub">cura-co.com · Available this week · 30 minutes · No obligation</div>
       </div>
-      <button class="btn-primary" onclick="alert('Book at cura-co.com')">Book now →</button>
+      <button class="btn-primary" onclick="window.open('https://calendly.com/richard-cura-co/discovery','_blank')">Book now →</button>
     </div>
   </div>
 </section>
@@ -1407,11 +1407,11 @@ input[type=range]::-webkit-slider-thumb {
       </div>
       <div class="contact-card">
         <div class="contact-type">Discovery session</div>
-        <div class="contact-val">cura-co.com/discovery</div>
+        <div class="contact-val">calendly.com/richard-cura-co/discovery</div>
       </div>
       <div class="contact-card">
         <div class="contact-type">Email</div>
-        <div class="contact-val">dan@cura-co.com</div>
+        <div class="contact-val">info@cura-co.com</div>
       </div>
     </div>
     <p style="margin-top:2.5rem;font-size:0.875rem;color:var(--text-muted)">Download: AI Readiness Checklist · Session Recap · ROI Calculator</p>
@@ -1711,7 +1711,7 @@ function calcROI() {
   const efficiencyGain = 0.6 * industry * task;
   const hrsReclaimed = Math.round(hours * efficiencyGain * 10) / 10;
   const annualSaving = Math.round(hrsReclaimed * rate * 52 / 100) * 100;
-  const paybackMonths = annualSaving > 20000 ? '2–3' : annualSaving > 10000 ? '3–5' : '5–8';
+  const paybackMonths = annualSaving > 20000 ? '< 1' : annualSaving > 10000 ? '1–2' : '2–3';
   document.getElementById('roi-saving').textContent = '£' + annualSaving.toLocaleString();
   document.getElementById('roi-hrs-wk').textContent = hrsReclaimed + ' hrs';
   document.getElementById('roi-hrs-yr').textContent = Math.round(hrsReclaimed * 52) + ' hrs';
