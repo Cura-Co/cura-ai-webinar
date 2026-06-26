@@ -310,6 +310,14 @@ html, body {
 .gap-card.deployed .gap-number { color: var(--error); }
 .gap-desc { font-size: 1.125rem; color: var(--text-primary); line-height: 1.4; margin-bottom: 0.5rem; }
 .gap-subdesc { font-size: 0.875rem; color: var(--text-muted); }
+.stat-source {
+  display: inline-flex; align-items: center; gap: 0.25rem;
+  font-size: 0.625rem; color: var(--text-muted);
+  text-decoration: none; border-bottom: 1px dotted var(--border-light);
+  margin-top: 0.5rem; transition: color 0.15s;
+}
+.stat-source:hover { color: var(--blue); border-bottom-color: var(--blue); }
+.stat-source::after { content: '↗'; font-size: 0.5rem; }
 .gap-footer {
   margin-top: 1.5rem;
   padding: 1rem 1.5rem;
@@ -909,11 +917,13 @@ input[type=range]::-webkit-slider-thumb {
         <div class="gap-number">73%</div>
         <div class="gap-desc">of SMEs have explored AI</div>
         <div class="gap-subdesc">in the last 12 months</div>
+        <a class="stat-source" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-early-2024" target="_blank" rel="noopener">McKinsey State of AI, 2024</a>
       </div>
       <div class="gap-card deployed">
         <div class="gap-number">12%</div>
         <div class="gap-desc">have successfully deployed it</div>
         <div class="gap-subdesc">any working automation in their business</div>
+        <a class="stat-source" href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai-in-early-2024" target="_blank" rel="noopener">McKinsey State of AI, 2024</a>
       </div>
     </div>
     <div class="gap-footer">The gap between exploring and deploying is where most businesses get stuck. That's what today is about.</div>
@@ -1209,6 +1219,7 @@ input[type=range]::-webkit-slider-thumb {
         <div class="card" style="margin-top:1rem">
           <p style="font-size:0.875rem;color:var(--text-secondary);line-height:1.7;font-style:italic">"We stopped thinking about whether AI could help us, and started thinking about what else we could automate. That mindset shift was as valuable as the automation itself."</p>
           <p style="font-size:0.75rem;color:var(--text-muted);margin-top:0.625rem">— Operations Director (anonymised)</p>
+          <a class="stat-source" href="https://cura-co.com/case-studies" target="_blank" rel="noopener">CURA client data, 2024</a>
         </div>
       </div>
     </div>
